@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: null
   locale: th-TH
-  baseUrl: USERNAME.github.io/IC-Cheat-Sheet-2026
+  baseUrl: BD-anan.github.io/IC-Cheat-Sheet-2026 
   ignorePatterns:
     - private
     - templates
